@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node .claude/hooks/claude-md-reminder.js 2>/dev/null || true",
+            "statusMessage": "Kiem tra xem co can cap nhat CLAUDE.md khong..."
+          }
+        ]
+      }
+    ]
+  }
+}
